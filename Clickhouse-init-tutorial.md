@@ -74,3 +74,6 @@
         'https://datasets-documentation.s3.eu-west-3.amazonaws.com/nyc-taxi/trips_{0..2}.gz',
         'TabSeparatedWithNames'
     );
+
+# changing config files
+    
