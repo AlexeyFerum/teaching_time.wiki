@@ -1,13 +1,13 @@
 # creating yandex cloud VM
     yc compute instance create \
-        --name clickhouse-node \
+        --name superset-node \
         --ssh-key ~/.ssh/id_rsa.pub \
         --create-boot-disk image-folder-id=standard-images,image-family=ubuntu-2004-lts,size=100,auto-delete=true \
         --network-interface subnet-name=default-ru-central1-a,nat-ip-version=ipv4 \
         --memory 16G \
         --cores 4 \
         --zone ru-central1-a \
-        --hostname clickhouse-node
+        --hostname superset-node
 
 # installing Docker ([source](https://docs.docker.com/engine/install/ubuntu/))
     sudo apt-get update
