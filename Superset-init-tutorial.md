@@ -53,6 +53,15 @@ Initialize a local Superset Instance
 
     sudo docker exec -it superset superset init
 
+# initiating Superset via git and Docker
+    git clone https://github.com/apache/superset.git
+    cd superset
+    git checkout 2.1.0
+    git status
+    
+    nano docker-compose-non-dev.yml -> change tag to 2.1.0
+    sudo docker compose -f docker-compose-non-dev.yml up
+
 # connecting Clickhouse to Superset
     sudo docker ps
     sudo docker exec -it <container_id> /bin/bash
