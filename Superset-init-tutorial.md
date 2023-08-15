@@ -59,7 +59,7 @@ Initialize a local Superset Instance
     git checkout 2.1.0
     git status
     
-    nano docker-compose-non-dev.yml -> change tag to 2.1.0
+    sudo nano docker-compose-non-dev.yml -> change tag to 2.1.0
     sudo docker compose -f docker-compose-non-dev.yml up
 
 # connecting Clickhouse to Superset
