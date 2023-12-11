@@ -62,6 +62,8 @@ Initialize a local Superset Instance
     sudo nano docker-compose-non-dev.yml -> change tag to 2.1.0
     sudo docker compose -f docker-compose-non-dev.yml up
 
+    password and login - admin
+
 # connecting Clickhouse to Superset
     sudo docker ps
     sudo docker exec -it <container_id> /bin/bash
