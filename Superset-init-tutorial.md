@@ -43,30 +43,28 @@ Initialize a local Superset Instance
               --password admin
 
     sudo docker exec -it superset superset db upgrade
-    
     sudo docker exec -it superset superset load_examples
-
     sudo docker exec -it superset superset init
 
 # initiating Superset via git and Docker
     git clone https://github.com/apache/superset.git
     cd superset
-    git checkout 2.1.0
+    git checkout 2.1.3
     git status
     
-    sudo nano docker-compose-non-dev.yml -> change tag to 2.1.0
+    sudo nano docker-compose-non-dev.yml # -> change tag to 2.1.3
     sudo docker compose -f docker-compose-non-dev.yml up
 
-    password and login - admin
+# password and login - admin
 
 # connecting Clickhouse to Superset
     sudo docker ps
     sudo docker exec -it <container_id> /bin/bash
 
-    pip install clickhouse-sqlalchemy
+    pip install clickhouse-sqlalchemy # or pip install clickhouse-connect. Check error logs if appear
     exit
     
     sudo docker restart <container_id>
 
-Connection string to add new Clickhouse - `clickhouse+native://login:password@host:9000/`
+Connection string to add new Clickhouse - `clickhouse+native://login:password@host:9000/` or `clickhousedb://{username}:{password}@{hostname}:{port}/{database}`
     
