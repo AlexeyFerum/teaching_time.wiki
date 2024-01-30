@@ -25,6 +25,7 @@
 
     sudo apt-get install -y clickhouse-server clickhouse-client
 
+# initiating and connecting to clickhouse
     sudo service clickhouse-server start
     sudo service clickhouse-server status
 
