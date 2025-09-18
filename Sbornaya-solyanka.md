@@ -179,16 +179,16 @@
 2. Open access to the outside world and reboot the cluster.
 
     ```
-    sudo nano /etc/postgresql/16/main/pg_hba.conf
+    sudo nano /etc/postgresql/17/main/pg_hba.conf
 
         host    all             all              0.0.0.0/0                       trust
         host    all             all              ::/0                            trust
 
-    sudo nano /etc/postgresql/16/main/postgresql.conf
+    sudo nano /etc/postgresql/17/main/postgresql.conf
         
         listen_addresses = '*'
 
-    sudo pg_ctlcluster 16 main restart
+    sudo pg_ctlcluster 17 main restart
     ```
 
 3. Loading test data. [Source](https://postgrespro.com/docs/postgrespro/10/demodb-bookings-installation.html).
