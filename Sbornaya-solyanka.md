@@ -195,8 +195,8 @@
     ```
     wget https://edu.postgrespro.com/demo-big-en.zip
     sudo apt-get install unzip
-    sudo unzip demo-big-en.zip -d ./datasets/
-    sudo -u postgres psql -f ./datasets/demo-big-en-20170815.sql
+    sudo unzip demo-big-en.zip -d /tmp/datasets/
+    sudo -u postgres psql -f /tmp/datasets/demo-big-en-20170815.sql
     ```
 
 
