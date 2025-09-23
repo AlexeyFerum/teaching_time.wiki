@@ -78,32 +78,9 @@
         'TabSeparatedWithNames'
     );
 
-# changing config files
-    sudo nano /etc/clickhouse-server/users.xml
-You should uncomment line `<access_management>1</access_management>` for obtaining an ability to create users and grant rights to them
-    <!-- Settings profile for user. -->
-            <profile>default</profile>
+# adding out-of-vm visibility
+    sudo vi /etc/clickhouse-server/config.d/x_config.xml
 
-            <!-- Quota for user. -->
-            <quota>default</quota>
-
-            <!-- User can create other users and grant rights to them. -->
-            <access_management>1</access_management>
-        </default>
-    </users>
-
-For external access change file `config.xml`. 
-
-    sudo nano /etc/clickhouse-server/config.xml
-Uncomment and change two `<listen_host></listen_host>` blocks.
-
-    ...
-    Listen specified address.
-    ...
-
-    <listen_host>0.0.0.0</listen_host>
-
-    <!-- Same for hosts without support for IPv6: -->
-    <listen_host>0.0.0.0</listen_host>
-
-    <!-- Default values - try listen localhost on IPv4 and IPv6. -->
+    <clickhouse>
+        <listen_host>0.0.0.0</listen_host>
+    </clickhouse>
