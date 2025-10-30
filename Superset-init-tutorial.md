@@ -29,7 +29,7 @@
 
 # initiating Superset via Docker ([source](https://hub.docker.com/r/apache/superset))
     sudo docker pull apache/superset
-    sudo docker run -d -p 8080:8088 -e "SUPERSET_SECRET_KEY=your_secret_key_here" --name superset apache/superset
+    sudo docker run -d -p 8080:8088 -e SUPERSET_SECRET_KEY="your_secret_key_here" --name superset apache/superset
 Note: you MUST set a secret key in the envvar SUPERSET_SECRET_KEY in order to start the container!
 
     openssl rand -base64 42
