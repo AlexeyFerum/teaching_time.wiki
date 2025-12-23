@@ -14,7 +14,7 @@
     yc compute instance create \
         --name pg-node \
         --ssh-key ~/.ssh/id_rsa.pub \
-        --create-boot-disk image-folder-id=standard-images,image-family=ubuntu-2004-lts,size=100,auto-delete=true \
+        --create-boot-disk image-folder-id=standard-images,image-family=ubuntu-2404-lts,size=100,auto-delete=true \
         --network-interface subnet-name=default-ru-central1-a,nat-ip-version=ipv4 \
         --memory 16G \
         --cores 4 \
@@ -179,16 +179,16 @@
 2. Open access to the outside world and reboot the cluster.
 
     ```
-    sudo nano /etc/postgresql/17/main/pg_hba.conf
+    sudo nano /etc/postgresql/18/main/pg_hba.conf
 
         host    all             all              0.0.0.0/0                       trust
         host    all             all              ::/0                            trust
 
-    sudo nano /etc/postgresql/17/main/postgresql.conf
+    sudo nano /etc/postgresql/18/main/postgresql.conf
         
         listen_addresses = '*'
 
-    sudo pg_ctlcluster 17 main restart
+    sudo pg_ctlcluster 18 main restart
     ```
 
 3. Loading test data. [Source](https://postgrespro.com/docs/postgrespro/10/demodb-bookings-installation.html).
