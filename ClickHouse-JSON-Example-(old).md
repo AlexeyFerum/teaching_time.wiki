@@ -1,3 +1,4 @@
+```sql
 CREATE TABLE test_string ( `t` DateTime, `v` String )
 ENGINE = MergeTree ORDER BY t;
 
@@ -97,3 +98,4 @@ FROM
         SELECT '{"AgentID":"10.1.8.1", "Header":{"Version":9,"Count":2}, "DataSets":[\n          [{"I":3,"V":"151"},{"I":8,"V":"109.195.122.130"},{"I":2,"V":"231"}],\n          [{"I":2,"V":"341"},{"I":3,"V":"221"},{"I":8,"V":"109.195.122.233"}]]}' AS json
     )
 )
+```
