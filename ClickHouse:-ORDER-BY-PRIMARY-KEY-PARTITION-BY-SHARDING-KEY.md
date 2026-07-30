@@ -1,5 +1,3 @@
-# ClickHouse: стандарт выбора ключей ORDER BY/PRIMARY KEY/PARTITION BY/SHARDING KEY
-
 Краткое практическое руководство для разработчиков, аналитиков и Data Engineer. Используйте перед созданием таблиц семейства MergeTree и Distributed в ClickHouse.
 
 ---
