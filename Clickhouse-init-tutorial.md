@@ -76,7 +76,8 @@
     FROM s3(
         'https://datasets-documentation.s3.eu-west-3.amazonaws.com/nyc-taxi/trips_{0..2}.gz',
         'TabSeparatedWithNames'
-    );
+    )
+    settings s3_allow_server_credentials_in_user_queries = 1;
 
 # adding out-of-vm visibility
     sudo vi /etc/clickhouse-server/config.d/x_config.xml
